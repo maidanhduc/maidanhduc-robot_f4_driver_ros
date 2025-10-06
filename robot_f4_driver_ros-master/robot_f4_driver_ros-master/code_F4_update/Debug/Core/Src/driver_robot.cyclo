@@ -1,0 +1,24 @@
+../Core/Inc/driver_robot.h:41:8:void Motor::goForward(uint32_t)	4
+../Core/Inc/driver_robot.h:46:8:void Motor::goReverse(uint32_t)	4
+../Core/Inc/driver_robot.h:51:8:void Motor::stop()	1
+../Core/Src/driver_robot.cpp:21:9:int16_t constrains(int16_t, int16_t, int16_t)	3
+../Core/Src/driver_robot.cpp:26:8:double fConstrain(double, double, double)	3
+../Core/Src/driver_robot.cpp:35:6:void soft_speed(int16_t*, uint32_t*, int16_t, uint32_t, uint8_t)	6
+../Core/Src/driver_robot.cpp:50:9:int16_t get_angle(int16_t)	3
+../Core/Src/driver_robot.cpp:57:9:int16_t PID_rotate(int16_t, int16_t)	1
+../Core/Src/driver_robot.cpp:85:6:void run_dc(uint8_t, int16_t)	2
+../Core/Src/driver_robot.cpp:92:6:void run_dc(uint8_t, uint8_t, uint8_t)	3
+../Core/Src/driver_robot.cpp:179:9:int16_t move_direction(int16_t, int16_t, int16_t, int16_t, uint32_t, uint8_t)	2
+../Core/Src/driver_robot.cpp:258:6:void test_DC()	2
+../Core/Src/driver_robot.cpp:265:6:void stop_all()	2
+../Core/Src/driver_robot.cpp:270:6:void ps3_pid()	9
+../Core/Src/driver_robot.cpp:315:6:void tien(uint16_t)	1
+../Core/Src/driver_robot.cpp:321:6:void lui(uint16_t)	1
+../Core/Src/driver_robot.cpp:327:6:void trai(uint16_t)	1
+../Core/Src/driver_robot.cpp:333:6:void phai(uint16_t)	1
+../Core/Src/driver_robot.cpp:339:6:void xoay_phai(uint16_t)	1
+../Core/Src/driver_robot.cpp:346:6:void xoay_phai_kd(uint16_t, uint16_t, uint16_t)	2
+../Core/Src/driver_robot.cpp:361:6:void xoay_trai(uint16_t)	1
+../Core/Src/driver_robot.cpp:368:6:void ps3_nor()	7
+../Core/Src/driver_robot.cpp:393:6:void ps3_pid_double(int32_t)	2
+../Core/Src/driver_robot.cpp:435:6:void control_pid_by_firebase(int16_t, int16_t)	6
